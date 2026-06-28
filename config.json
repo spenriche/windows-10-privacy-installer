@@ -1,0 +1,73 @@
+{
+  "$schema": "Optional toggles for Apply-Win10Privacy.ps1",
+  "options": {
+    "uninstallOneDrive": true,
+    "unlinkOneDrive": true,
+    "safeSearchStrict": true,
+    "disableGameMode": true,
+    "attemptLocalAccountPrompt": false,
+    "clearActivityHistory": true,
+    "clearSearchHistory": true,
+    "deleteDiagnosticData": true,
+    "configureEdge": true
+  },
+  "startupAppsToDisable": [
+    "OneDrive",
+    "Teams",
+    "Skype",
+    "Xbox",
+    "Cortana",
+    "Phone Link",
+    "Your Phone"
+  ],
+  "appsToUninstall": [
+    "Microsoft.549981C3F5F10",
+    "Microsoft.XboxApp",
+    "Microsoft.XboxGameOverlay",
+    "Microsoft.XboxIdentityProvider",
+    "Microsoft.XboxGamingOverlay",
+    "Microsoft.XboxSpeechToTextOverlay",
+    "Microsoft.Xbox.TCUI",
+    "Microsoft.Microsoft3DViewer",
+    "Microsoft.MixedReality.Portal",
+    "Microsoft.MSPaint",
+    "Microsoft.SkypeApp",
+    "Microsoft.YourPhone",
+    "microsoft.people",
+    "Microsoft.ZuneVideo",
+    "Microsoft.WindowsMaps",
+    "Microsoft.BingWeather",
+    "Microsoft.BingNews",
+    "Microsoft.WindowsFeedbackHub",
+    "Microsoft.GetHelp",
+    "Microsoft.Getstarted",
+    "Microsoft.ZuneMusic",
+    "Microsoft.MicrosoftSolitaireCollection",
+    "Microsoft.MicrosoftOfficeHub"
+  ],
+  "servicesToDisable": [
+    "DiagTrack",
+    "dmwappushservice",
+    "lfsvc",
+    "MapsBroker",
+    "RemoteRegistry",
+    "WerSvc",
+    "Fax",
+    "RetailDemo"
+  ],
+  "scheduledTaskPaths": [
+    "\\Microsoft\\Windows\\Application Experience\\Microsoft Compatibility Appraiser",
+    "\\Microsoft\\Windows\\Application Experience\\ProgramDataUpdater",
+    "\\Microsoft\\Windows\\Application Experience\\StartupAppTask",
+    "\\Microsoft\\Windows\\Autochk\\Proxy",
+    "\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator",
+    "\\Microsoft\\Windows\\Customer Experience Improvement Program\\UsbCeip",
+    "\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticDataCollector",
+    "\\Microsoft\\Windows\\DiskDiagnostic\\Microsoft-Windows-DiskDiagnosticResolver",
+    "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClient",
+    "\\Microsoft\\Windows\\Feedback\\Siuf\\DmClientOnScenarioDownload",
+    "\\Microsoft\\Windows\\Maps\\MapsUpdateTask",
+    "\\Microsoft\\Windows\\Maps\\MapsToastTask",
+    "\\Microsoft\\Windows\\Power Efficiency Diagnostics\\AnalyzeSystem"
+  ]
+}
